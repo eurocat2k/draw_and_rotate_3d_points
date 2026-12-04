@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title><%= title %></title>
+        <link rel="shortcut icon" href="#" type="image/x-icon">
+        <link rel='stylesheet' href='/stylesheets/style.css' />
+        <script defer src="/javascripts/drawpoly3d.js"></script>
+    </head>
+    <body>
+        <h1><%= title %></h1>
+        <p>Small tutorial code: how to draw and rotate <%= title %> in virtual space.</p>
+        <div class="container">
+            <div class="left_container">
+                <label for="vcount">vertices:<span id="vval">00</span></label>
+                <label for="f">f:<span id="fval">0.0</span></label>
+                <label for="stepx">step:<span id="sval">0.0</span></label>
+                <!-- <label for="deltaYaw">deltaYaw=<span id="dyval">000.00000</span></label>
+                <label for="deltaPitch">deltaPitch=<span id="dpval">000.00000</span></label>
+                <label for="deltaRoll">deltaRoll=<span id="drval">000.000000</span></label> -->
+                <label for="Yaw">Yaw:<span id="yval">000</span></label>
+                <label for="Pitch">Pitch:<span id="pval">000</span></label>
+                <label for="Roll">Roll:<span id="rval">000</span></label>
+            </div>
+            <canvas id="canvas" width="600" height="600"></canvas>
+            <div class="right_container"></div>
+        </div>
+    </body>
+</html>
