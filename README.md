@@ -1,9 +1,11 @@
 # draw_and_rotate_3d_points
+
 ![screen_shot](./docs/images/drawpoint3d.png)
+
 ## Install
 >**Note!** You must have latest **```NodeJS```** installed!
 
-Get the package downloading from its source site. Extraxt - if archived - into a directory. Step into the directory and call **```npm i --omit=dev```** command. This shoud complete the installation of all required packages.
+Get the package downloading from its source site. Extract - if archived - into a directory. Step into the directory and call **```npm i --omit=dev```** command. This shoud complete the installation of all required packages.
 
 >**Note**: if the installation concludes with some audit issues, handle them as suggested!
 
