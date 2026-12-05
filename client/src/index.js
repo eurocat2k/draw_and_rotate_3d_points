@@ -38,8 +38,10 @@ window.onload = (() => {
      * @name render function with arguments
      */
     function render(gc, config) {
+        gc.ctx.beginPath();
         gc.ctx.fillStyle = "#7dd1f1";
-        gc.ctx.fillRect(0, 0, 600, 600);
+        gc.ctx.clearRect(0, 0, 600, 600);
+        gc.ctx.closePath();
         // ytheta += dytheta;
         if ((ytheta) < 2 * Math.PI) {
             ytheta += dytheta;
